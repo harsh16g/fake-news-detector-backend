@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+joblib
+newspaper3k
+lxml
+lxml_html_clean
+openpyxl

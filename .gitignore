@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+Fake.csv
+True.csv
+fake_real_news.csv
